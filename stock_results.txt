@@ -1,0 +1,15 @@
+Stock Symbol: $VIX
+Amount Invested: $1900.00
+Unrealized Gain/Loss: $1400.00
+Unrealized Gain/Loss %: 73.68%
+
+Stock Symbol: GLD
+Amount Invested: $12400.00
+Unrealized Gain/Loss: $21500.00
+Unrealized Gain/Loss %: 173.39%
+
+Stock Symbol: GLD
+Amount Invested: $100.00
+Unrealized Gain/Loss: $50.00
+Unrealized Gain/Loss %: 50.00%
+
